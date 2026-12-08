@@ -26,8 +26,8 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-flask:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-flask:${{ github.sha }}
+            emiljose0/hola-mundo-flask:latest
+            emiljose0/hola-mundo-flask:${{ github.sha }}
 
   deploy:
     runs-on: ubuntu-latest
